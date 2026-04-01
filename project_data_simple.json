@@ -1,0 +1,2492 @@
+[
+  {
+    "Project": "Hangar Thai Army",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2022
+  },
+  {
+    "Project": "Makro DC @ Bang Pu",
+    "Segment": "Factory",
+    "Tons": 280,
+    "Year": 2022
+  },
+  {
+    "Project": "RB Tower (Cloud 11)",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2022
+  },
+  {
+    "Project": "PCG Pet food",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2022
+  },
+  {
+    "Project": "New Cargo Warehouse &  Fire Station @ CNX",
+    "Segment": "Factory",
+    "Tons": 550,
+    "Year": 2022
+  },
+  {
+    "Project": "Makro DC @ Ban Khai",
+    "Segment": "Factory",
+    "Tons": 460,
+    "Year": 2022
+  },
+  {
+    "Project": "KVF Fresh Products",
+    "Segment": "Factory",
+    "Tons": 240,
+    "Year": 2022
+  },
+  {
+    "Project": " Reckitt Benckiser (Thailand)",
+    "Segment": "Factory",
+    "Tons": 600,
+    "Year": 2022
+  },
+  {
+    "Project": "Guan Yin statue monument",
+    "Segment": "Others",
+    "Tons": 500,
+    "Year": 2022
+  },
+  {
+    "Project": "B.GRIMM warehouse ",
+    "Segment": "Factory",
+    "Tons": 120,
+    "Year": 2022
+  },
+  {
+    "Project": " Talad Thai market (New Phase)",
+    "Segment": "Building",
+    "Tons": 300,
+    "Year": 2022
+  },
+  {
+    "Project": "Bio Complex ph.2",
+    "Segment": "Factory",
+    "Tons": 3500,
+    "Year": 2022
+  },
+  {
+    "Project": " The new Dusit Zoo",
+    "Segment": "Building",
+    "Tons": 500,
+    "Year": 2022
+  },
+  {
+    "Project": " Nestlé Purina Ph.2",
+    "Segment": "Factory",
+    "Tons": 250,
+    "Year": 2022
+  },
+  {
+    "Project": " BKV Office & Warehouse",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2022
+  },
+  {
+    "Project": " Debhakam resident",
+    "Segment": "Building",
+    "Tons": 250,
+    "Year": 2022
+  },
+  {
+    "Project": " Thai Tokai Carbon",
+    "Segment": "Factory",
+    "Tons": 1200,
+    "Year": 2022
+  },
+  {
+    "Project": " Horizon+ EV Car (Foxconn)",
+    "Segment": "Factory",
+    "Tons": 9600,
+    "Year": 2022
+  },
+  {
+    "Project": " Fish Market Laem Chabang",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2022
+  },
+  {
+    "Project": "PTTEP Songkla",
+    "Segment": "Factory",
+    "Tons": 90,
+    "Year": 2022
+  },
+  {
+    "Project": "Central Westville Ratchaphruek ",
+    "Segment": "Building",
+    "Tons": 350,
+    "Year": 2022
+  },
+  {
+    "Project": " Unicord Pet food",
+    "Segment": "Factory",
+    "Tons": 340,
+    "Year": 2022
+  },
+  {
+    "Project": "Knauf Thailand",
+    "Segment": "Factory",
+    "Tons": 900,
+    "Year": 2022
+  },
+  {
+    "Project": " K. House",
+    "Segment": "Others",
+    "Tons": 100,
+    "Year": 2022
+  },
+  {
+    "Project": " Observatory Sky Walk Laem Chabang",
+    "Segment": "Building",
+    "Tons": 300,
+    "Year": 2022
+  },
+  {
+    "Project": "Cargo Chiang mai Airport",
+    "Segment": "Factory",
+    "Tons": 210,
+    "Year": 2023
+  },
+  {
+    "Project": " BTMT (Bridgestone Tire Manufacturing) Ph. 6",
+    "Segment": "Factory",
+    "Tons": 700,
+    "Year": 2022
+  },
+  {
+    "Project": "ESR Logistic park",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2022
+  },
+  {
+    "Project": "Suan Chitralada Palace Vassal Dormitory",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2022
+  },
+  {
+    "Project": "BANGKOK MALL @ Bang Na",
+    "Segment": "Building",
+    "Tons": 3000,
+    "Year": 2022
+  },
+  {
+    "Project": " AVX phase.2",
+    "Segment": "Factory",
+    "Tons": 3000,
+    "Year": 2023
+  },
+  {
+    "Project": "Central Nakron Pathom",
+    "Segment": "Building",
+    "Tons": 250,
+    "Year": 2023
+  },
+  {
+    "Project": "Marine Gold cold storage",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2023
+  },
+  {
+    "Project": "Bridgestone Passenger CarTire",
+    "Segment": "Factory",
+    "Tons": 220,
+    "Year": 2023
+  },
+  {
+    "Project": " Khlong Maha Sawat Bridge",
+    "Segment": "Others",
+    "Tons": 120,
+    "Year": 2023
+  },
+  {
+    "Project": "Alpha Baby Care",
+    "Segment": "Factory",
+    "Tons": 150,
+    "Year": 2023
+  },
+  {
+    "Project": "Taiwan Minsheng Lynx",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2023
+  },
+  {
+    "Project": "Skywalk Maharaj Hospital",
+    "Segment": "Others",
+    "Tons": 150,
+    "Year": 2023
+  },
+  {
+    "Project": "SINFONIA electronic tehnology",
+    "Segment": "Factory",
+    "Tons": 120,
+    "Year": 2023
+  },
+  {
+    "Project": "Sakonnakhon Airport expansion ph.2",
+    "Segment": "Building",
+    "Tons": 300,
+    "Year": 2023
+  },
+  {
+    "Project": "Isuzu Casting & Assembly ",
+    "Segment": "Factory",
+    "Tons": 1600,
+    "Year": 2023
+  },
+  {
+    "Project": " Thai Foods Feed Mills",
+    "Segment": "Factory",
+    "Tons": 350,
+    "Year": 2023
+  },
+  {
+    "Project": " Kellogg Thailand",
+    "Segment": "Factory",
+    "Tons": 1000,
+    "Year": 2023
+  },
+  {
+    "Project": "Pagoda @ WatPhutthaprommayan",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2023
+  },
+  {
+    "Project": " Automation Parking Tower @ EXAT Head office",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2023
+  },
+  {
+    "Project": " Talaad Thai_ (ค้าข้าว)",
+    "Segment": "Building",
+    "Tons": 600,
+    "Year": 2023
+  },
+  {
+    "Project": " ACG Capsules Ph.2",
+    "Segment": "Factory",
+    "Tons": 1000,
+    "Year": 2023
+  },
+  {
+    "Project": " Central ladprao 2 (North Pole Retail) ",
+    "Segment": "Building",
+    "Tons": 2000,
+    "Year": 2023
+  },
+  {
+    "Project": " Wellington school :  Football field",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2023
+  },
+  {
+    "Project": " Lynx Inter Express warehouse",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2023
+  },
+  {
+    "Project": " One Wellness center",
+    "Segment": "Building",
+    "Tons": 260,
+    "Year": 2023
+  },
+  {
+    "Project": " Redcross Office Sriracha",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2023
+  },
+  {
+    "Project": " Synchrotron Light Research Institute",
+    "Segment": "Building",
+    "Tons": 680,
+    "Year": 2023
+  },
+  {
+    "Project": " CP DC Lamphun Expansion",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2023
+  },
+  {
+    "Project": " Nihon Shokken",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2023
+  },
+  {
+    "Project": " Health Science Park and Veterinary Hospital",
+    "Segment": "Building",
+    "Tons": 400,
+    "Year": 2023
+  },
+  {
+    "Project": " SAPPE beauti drink factory Ph.2",
+    "Segment": "Factory",
+    "Tons": 320,
+    "Year": 2023
+  },
+  {
+    "Project": " H.YAI  House",
+    "Segment": "Others",
+    "Tons": 25,
+    "Year": 2023
+  },
+  {
+    "Project": " Riceland warehouse",
+    "Segment": "Factory",
+    "Tons": 120,
+    "Year": 2023
+  },
+  {
+    "Project": " K99 Plastech Autopart ชั้นลอย",
+    "Segment": "Factory",
+    "Tons": 100,
+    "Year": 2023
+  },
+  {
+    "Project": " K99 Plastech Autopart โครงสร้างหลัก",
+    "Segment": "Factory",
+    "Tons": 150,
+    "Year": 2023
+  },
+  {
+    "Project": " Semiconductor factory",
+    "Segment": "Factory",
+    "Tons": 800,
+    "Year": 2023
+  },
+  {
+    "Project": " MEA Automated warehouse",
+    "Segment": "Factory",
+    "Tons": 120,
+    "Year": 2023
+  },
+  {
+    "Project": " ASRB Warehouse (BG97 & 98)",
+    "Segment": "Factory",
+    "Tons": 100,
+    "Year": 2023
+  },
+  {
+    "Project": "Chonburi Royal Honor Auditorium",
+    "Segment": "Building",
+    "Tons": 150,
+    "Year": 2023
+  },
+  {
+    "Project": " Lotus Biscoff cookie plant",
+    "Segment": "Factory",
+    "Tons": 720,
+    "Year": 2023
+  },
+  {
+    "Project": " Paseo Town (Re-roof)",
+    "Segment": "Building",
+    "Tons": 50,
+    "Year": 2023
+  },
+  {
+    "Project": " Saraburi International School",
+    "Segment": "Building",
+    "Tons": 600,
+    "Year": 2023
+  },
+  {
+    "Project": "Faculty of Engineering PSU",
+    "Segment": "Building",
+    "Tons": 50,
+    "Year": 2023
+  },
+  {
+    "Project": " IPST New Head office",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2023
+  },
+  {
+    "Project": "Emerging Disease Hospital",
+    "Segment": "Building",
+    "Tons": 300,
+    "Year": 2023
+  },
+  {
+    "Project": "ASRS Samut Prakan",
+    "Segment": "Factory",
+    "Tons": 2500,
+    "Year": 2023
+  },
+  {
+    "Project": "Data Safe_JWD",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2023
+  },
+  {
+    "Project": "ST Plastic Sampran",
+    "Segment": "Factory",
+    "Tons": 190,
+    "Year": 2023
+  },
+  {
+    "Project": "Naval Public Works Office",
+    "Segment": "Building",
+    "Tons": 670,
+    "Year": 2023
+  },
+  {
+    "Project": "Sima Furnish",
+    "Segment": "Building",
+    "Tons": 25,
+    "Year": 2023
+  },
+  {
+    "Project": "Roof Drop off Terminal 1-2 DMK ",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2023
+  },
+  {
+    "Project": " R&B Food",
+    "Segment": "Factory",
+    "Tons": 1200,
+    "Year": 2023
+  },
+  {
+    "Project": " CP Roasting coffee factory",
+    "Segment": "Factory",
+    "Tons": 100,
+    "Year": 2023
+  },
+  {
+    "Project": " PTT OR Community mall",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2023
+  },
+  {
+    "Project": " Kyocera Lumphun",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2023
+  },
+  {
+    "Project": "Phutthaisawan Floor Protection",
+    "Segment": "Flood protection",
+    "Tons": 250,
+    "Year": 2023
+  },
+  {
+    "Project": "Winhere brake factory",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2023
+  },
+  {
+    "Project": "PEA warehouse",
+    "Segment": "Factory",
+    "Tons": 160,
+    "Year": 2023
+  },
+  {
+    "Project": "Analog advice",
+    "Segment": "Factory",
+    "Tons": 2000,
+    "Year": 2023
+  },
+  {
+    "Project": "SENA Development Rental warehouse",
+    "Segment": "Factory",
+    "Tons": 290,
+    "Year": 2023
+  },
+  {
+    "Project": "Pioneer warehouse",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2023
+  },
+  {
+    "Project": "Perfect Campanion",
+    "Segment": "Factory",
+    "Tons": 250,
+    "Year": 2023
+  },
+  {
+    "Project": "แหล่งท่องเที่ยวเชิงนิเวศเลียบชายฝั่ง ทะเลบ้านหัวแหลม",
+    "Segment": "Others",
+    "Tons": 300,
+    "Year": 2023
+  },
+  {
+    "Project": "Arun Plus & CATL Battery",
+    "Segment": "Factory",
+    "Tons": 150,
+    "Year": 2023
+  },
+  {
+    "Project": "I-EA-T Head office",
+    "Segment": "Others",
+    "Tons": 250,
+    "Year": 2023
+  },
+  {
+    "Project": "Beverage Warehouse",
+    "Segment": "Factory",
+    "Tons": 140,
+    "Year": 2023
+  },
+  {
+    "Project": "Durian processing warehouse",
+    "Segment": "Factory",
+    "Tons": 50,
+    "Year": 2023
+  },
+  {
+    "Project": "Re-Build Hadyai Plaza Market 2",
+    "Segment": "Building",
+    "Tons": 230,
+    "Year": 2023
+  },
+  {
+    "Project": "CPALL CDC Hadyai",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2023
+  },
+  {
+    "Project": "Skyfood factory (Centaco)",
+    "Segment": "Factory",
+    "Tons": 1500,
+    "Year": 2023
+  },
+  {
+    "Project": "AR Steel warehouse",
+    "Segment": "Factory",
+    "Tons": 100,
+    "Year": 2023
+  },
+  {
+    "Project": "Khlong Lat Phrao Steel Bridge",
+    "Segment": "Others",
+    "Tons": 250,
+    "Year": 2023
+  },
+  {
+    "Project": "Skywalk Siam Bioscience",
+    "Segment": "Others",
+    "Tons": 50,
+    "Year": 2023
+  },
+  {
+    "Project": "Alpha ASRS Cold storage",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2023
+  },
+  {
+    "Project": "Healthy Max Office and warehouse",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2023
+  },
+  {
+    "Project": "NEO ASRS Warehouse",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2023
+  },
+  {
+    "Project": "องค์เจ้าแม่กวนอิม TPIPP",
+    "Segment": "Others",
+    "Tons": 700,
+    "Year": 2023
+  },
+  {
+    "Project": "PNS Residence",
+    "Segment": "Others",
+    "Tons": 80,
+    "Year": 2023
+  },
+  {
+    "Project": "BMA : Minburi Sport Center",
+    "Segment": "Building",
+    "Tons": 180,
+    "Year": 2024
+  },
+  {
+    "Project": " Suki Teenoi Head Office",
+    "Segment": "Building",
+    "Tons": 40,
+    "Year": 2023
+  },
+  {
+    "Project": " Advanced Energy Industries",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2023
+  },
+  {
+    "Project": " Gold Circuit Electronics",
+    "Segment": "Factory",
+    "Tons": 800,
+    "Year": 2024
+  },
+  {
+    "Project": "Triumph Motorcycles",
+    "Segment": "Factory",
+    "Tons": 550,
+    "Year": 2023
+  },
+  {
+    "Project": "Omega Logistic Campus",
+    "Segment": "Factory",
+    "Tons": 700,
+    "Year": 2023
+  },
+  {
+    "Project": "Shin warehouse",
+    "Segment": "Factory",
+    "Tons": 100,
+    "Year": 2023
+  },
+  {
+    "Project": "Giant crane engineering",
+    "Segment": "Factory",
+    "Tons": 50,
+    "Year": 2023
+  },
+  {
+    "Project": "Ratchadamnoen Knowledge and Culture Avenue",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2023
+  },
+  {
+    "Project": "B Autohaus Vibhavadi",
+    "Segment": "Building",
+    "Tons": 80,
+    "Year": 2023
+  },
+  {
+    "Project": "Kawami En Matcha Warehouse",
+    "Segment": "Factory",
+    "Tons": 40,
+    "Year": 2023
+  },
+  {
+    "Project": "K.THANATTA’S HOUSE",
+    "Segment": "Others",
+    "Tons": 60,
+    "Year": 2023
+  },
+  {
+    "Project": "Euro Creation Showroom",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2023
+  },
+  {
+    "Project": "PEA Concrete Factory Kanchanaburi",
+    "Segment": "Factory",
+    "Tons": 180,
+    "Year": 2023
+  },
+  {
+    "Project": "Boonmitr Silom Towers ",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": "Toyotomi Auto Parts",
+    "Segment": "Factory",
+    "Tons": 1300,
+    "Year": 2024
+  },
+  {
+    "Project": "Pac.S ph.2",
+    "Segment": "Factory",
+    "Tons": 220,
+    "Year": 2024
+  },
+  {
+    "Project": "Thai Yazaki factory",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2024
+  },
+  {
+    "Project": "New Wave Logistic Park",
+    "Segment": "Factory",
+    "Tons": 450,
+    "Year": 2024
+  },
+  {
+    "Project": "Tennis Court Bangkok Pattana School",
+    "Segment": "Building",
+    "Tons": 150,
+    "Year": 2024
+  },
+  {
+    "Project": "Jin Sung Tractor Spare Parts factory",
+    "Segment": "Factory",
+    "Tons": 350,
+    "Year": 2024
+  },
+  {
+    "Project": "Rama 3 International School",
+    "Segment": "Building",
+    "Tons": 1000,
+    "Year": 2024
+  },
+  {
+    "Project": "BMA : Saphansung Recreation Center",
+    "Segment": "Building",
+    "Tons": 120,
+    "Year": 2024
+  },
+  {
+    "Project": "ALP Smart warehouse",
+    "Segment": "Factory",
+    "Tons": 3000,
+    "Year": 2024
+  },
+  {
+    "Project": "Thung Khru Badminton",
+    "Segment": "Building",
+    "Tons": 80,
+    "Year": 2024
+  },
+  {
+    "Project": "Yamamori factory",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": "Major Cineplex Big C Pattani",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2024
+  },
+  {
+    "Project": " Office @ Rangsit",
+    "Segment": "Building",
+    "Tons": 20,
+    "Year": 2024
+  },
+  {
+    "Project": " Advanex Thailand",
+    "Segment": "Factory",
+    "Tons": 380,
+    "Year": 2024
+  },
+  {
+    "Project": " Oatside Milk Thailand",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2024
+  },
+  {
+    "Project": " K.MONGKOL’S HOUSE",
+    "Segment": "Building",
+    "Tons": 20,
+    "Year": 2024
+  },
+  {
+    "Project": " Taiwan Fu Hsing Industrial",
+    "Segment": "Factory",
+    "Tons": 750,
+    "Year": 2024
+  },
+  {
+    "Project": " Alpha Industrial Solution",
+    "Segment": "Factory",
+    "Tons": 420,
+    "Year": 2024
+  },
+  {
+    "Project": "SB Design Square @ Ramindra",
+    "Segment": "Building",
+    "Tons": 120,
+    "Year": 2024
+  },
+  {
+    "Project": " Celestica",
+    "Segment": "Factory",
+    "Tons": 2500,
+    "Year": 2024
+  },
+  {
+    "Project": " Phatthalung Municipality building",
+    "Segment": "Building",
+    "Tons": 125,
+    "Year": 2024
+  },
+  {
+    "Project": "Inaba ciao Cat food factory",
+    "Segment": "Factory",
+    "Tons": 430,
+    "Year": 2024
+  },
+  {
+    "Project": "Hathairat Village",
+    "Segment": "Building",
+    "Tons": 50,
+    "Year": 2024
+  },
+  {
+    "Project": "Observation deck & Sky walk Ban Hua Laem",
+    "Segment": "Building",
+    "Tons": 70,
+    "Year": 2024
+  },
+  {
+    "Project": "Kim Pai printing",
+    "Segment": "Factory",
+    "Tons": 390,
+    "Year": 2024
+  },
+  {
+    "Project": "Nahm Sanitaryware",
+    "Segment": "Factory",
+    "Tons": 240,
+    "Year": 2024
+  },
+  {
+    "Project": " Transshipment & Stabling Yard @ Na Tha",
+    "Segment": "Factory",
+    "Tons": 2500,
+    "Year": 2024
+  },
+  {
+    "Project": " RIH : RSU International  Hospital",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2022
+  },
+  {
+    "Project": "MGC Electrotechno factory ",
+    "Segment": "Factory",
+    "Tons": 220,
+    "Year": 2024
+  },
+  {
+    "Project": "ESR Bowin Aquarium Fiberglass",
+    "Segment": "Factory",
+    "Tons": 550,
+    "Year": 2024
+  },
+  {
+    "Project": "Farmhouse Distribution center",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": " Pat Rangsit Hospital expansion building",
+    "Segment": "Building",
+    "Tons": 150,
+    "Year": 2024
+  },
+  {
+    "Project": " VNT Interprint factory",
+    "Segment": "Factory",
+    "Tons": 210,
+    "Year": 2024
+  },
+  {
+    "Project": " Interfood sauce factory",
+    "Segment": "Factory",
+    "Tons": 110,
+    "Year": 2024
+  },
+  {
+    "Project": "Double Goose factory",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": " Fabrinet",
+    "Segment": "Factory",
+    "Tons": 150,
+    "Year": 2024
+  },
+  {
+    "Project": "QBD Technologies expansion ",
+    "Segment": "Factory",
+    "Tons": 295,
+    "Year": 2024
+  },
+  {
+    "Project": "Taiwan Union Technology",
+    "Segment": "Factory",
+    "Tons": 3400,
+    "Year": 2024
+  },
+  {
+    "Project": "Asia Metal office",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2024
+  },
+  {
+    "Project": "Vibhavadi 20 House",
+    "Segment": "Building",
+    "Tons": 30,
+    "Year": 2024
+  },
+  {
+    "Project": "Go wholesale @ Phuket",
+    "Segment": "Building",
+    "Tons": 150,
+    "Year": 2024
+  },
+  {
+    "Project": "Central Rama 9 Phase 2",
+    "Segment": "Building",
+    "Tons": 350,
+    "Year": 2024
+  },
+  {
+    "Project": "GPSC Workshop & Office",
+    "Segment": "Building",
+    "Tons": 90,
+    "Year": 2024
+  },
+  {
+    "Project": "CJ More supermarket",
+    "Segment": "Building",
+    "Tons": 990,
+    "Year": 2024
+  },
+  {
+    "Project": "S39 office building",
+    "Segment": "Building",
+    "Tons": 60,
+    "Year": 2024
+  },
+  {
+    "Project": "Blue Copper Cafe and Restaurant",
+    "Segment": "Building",
+    "Tons": 50,
+    "Year": 2024
+  },
+  {
+    "Project": "BJC Food and Cosmetic",
+    "Segment": "Building",
+    "Tons": 300,
+    "Year": 2024
+  },
+  {
+    "Project": "Dr.Supachai Clinic",
+    "Segment": "Building",
+    "Tons": 50,
+    "Year": 2024
+  },
+  {
+    "Project": "Amerasian Fragrance factory",
+    "Segment": "Factory",
+    "Tons": 150,
+    "Year": 2024
+  },
+  {
+    "Project": "CP RAM : Coffee bean roasting plant",
+    "Segment": "Factory",
+    "Tons": 180,
+    "Year": 2024
+  },
+  {
+    "Project": "Anya Restaurant ",
+    "Segment": "Building",
+    "Tons": 30,
+    "Year": 2024
+  },
+  {
+    "Project": "Central Krabi",
+    "Segment": "Building",
+    "Tons": 220,
+    "Year": 2024
+  },
+  {
+    "Project": "One Thai Foods factory",
+    "Segment": "Factory",
+    "Tons": 440,
+    "Year": 2024
+  },
+  {
+    "Project": "ESR Bang Bo",
+    "Segment": "Factory",
+    "Tons": 250,
+    "Year": 2024
+  },
+  {
+    "Project": "Reignwood Park : Sport complex",
+    "Segment": "Building",
+    "Tons": 350,
+    "Year": 2024
+  },
+  {
+    "Project": "Sathira-Dhammasathan Bodhisattva Valley",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2024
+  },
+  {
+    "Project": "Prawet House",
+    "Segment": "Building",
+    "Tons": 40,
+    "Year": 2024
+  },
+  {
+    "Project": "Google Data center Ph.1-3",
+    "Segment": "Data center",
+    "Tons": 9000,
+    "Year": 2024
+  },
+  {
+    "Project": "Amazon Coffee Distubution Ph.3",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": "IM Electronic ",
+    "Segment": "Factory",
+    "Tons": 240,
+    "Year": 2024
+  },
+  {
+    "Project": "SATS Food Solutions",
+    "Segment": "Factory",
+    "Tons": 350,
+    "Year": 2024
+  },
+  {
+    "Project": "Zhen Ding Tech Thailand",
+    "Segment": "Factory",
+    "Tons": 500,
+    "Year": 2024
+  },
+  {
+    "Project": "Phuket Observation Skywalk",
+    "Segment": "Building",
+    "Tons": 120,
+    "Year": 2024
+  },
+  {
+    "Project": "K Min ingredients Pet food",
+    "Segment": "Factory",
+    "Tons": 340,
+    "Year": 2024
+  },
+  {
+    "Project": "Majestic Food Warehouse",
+    "Segment": "Factory",
+    "Tons": 100,
+    "Year": 2024
+  },
+  {
+    "Project": "Xing da Steel Cord Plant 2",
+    "Segment": "Factory",
+    "Tons": 2100,
+    "Year": 2024
+  },
+  {
+    "Project": "Chao ASRS warehouse ",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2024
+  },
+  {
+    "Project": "Dhammakaya multipurpose building",
+    "Segment": "Building",
+    "Tons": 480,
+    "Year": 2024
+  },
+  {
+    "Project": "Tyson Feed Mill",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2024
+  },
+  {
+    "Project": "MRT South Purple Line Entrance Building",
+    "Segment": "Building",
+    "Tons": 500,
+    "Year": 2024
+  },
+  {
+    "Project": "Ubon Cassava flour factory",
+    "Segment": "Factory",
+    "Tons": 800,
+    "Year": 2024
+  },
+  {
+    "Project": "Air Traffic Control Tower U-Tapao",
+    "Segment": "Building",
+    "Tons": 250,
+    "Year": 2024
+  },
+  {
+    "Project": "Phetchaburi : Cellular beam building",
+    "Segment": "Building",
+    "Tons": 40,
+    "Year": 2024
+  },
+  {
+    "Project": "Pagoda Wat Saeng Kaew",
+    "Segment": "Building",
+    "Tons": 300,
+    "Year": 2024
+  },
+  {
+    "Project": "Mill Hill international school",
+    "Segment": "Building",
+    "Tons": 150,
+    "Year": 2024
+  },
+  {
+    "Project": "Gymnasium Faculty of Education",
+    "Segment": "Building",
+    "Tons": 70,
+    "Year": 2024
+  },
+  {
+    "Project": "Expansion Roof hall Central  Bang Na",
+    "Segment": "Building",
+    "Tons": 320,
+    "Year": 2024
+  },
+  {
+    "Project": "Kewpie food factory",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2024
+  },
+  {
+    "Project": "Chomthong & Prachaniwet2 Recreation Center",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": "Advanex Thailand",
+    "Segment": "Factory",
+    "Tons": 500,
+    "Year": 2024
+  },
+  {
+    "Project": "Nan Nakorn Airport",
+    "Segment": "Building",
+    "Tons": 600,
+    "Year": 2024
+  },
+  {
+    "Project": "Artop Media office building",
+    "Segment": "Building",
+    "Tons": 120,
+    "Year": 2024
+  },
+  {
+    "Project": "i-Tail Samutsakorn",
+    "Segment": "Factory",
+    "Tons": 450,
+    "Year": 2024
+  },
+  {
+    "Project": "Skywalk Khao Sok National park",
+    "Segment": "Others",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": "Auditorium hall @ PSU Pattani",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": "TOBAE Seasoning sauce factory ",
+    "Segment": "Factory",
+    "Tons": 150,
+    "Year": 2024
+  },
+  {
+    "Project": "Rama IV Bridge Flood Protection",
+    "Segment": "Flood protection",
+    "Tons": 150,
+    "Year": 2024
+  },
+  {
+    "Project": "AWS Data center Ph.2",
+    "Segment": "Data center",
+    "Tons": 1000,
+    "Year": 2024
+  },
+  {
+    "Project": "EP Primary School NRRU",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2024
+  },
+  {
+    "Project": "Protection PTT Gas Pipeline",
+    "Segment": "Flood protection",
+    "Tons": 192,
+    "Year": 2024
+  },
+  {
+    "Project": "HMC New Laboratory Building",
+    "Segment": "Building",
+    "Tons": 70,
+    "Year": 2024
+  },
+  {
+    "Project": "URSCHEL factory",
+    "Segment": "Factory",
+    "Tons": 250,
+    "Year": 2024
+  },
+  {
+    "Project": "STARTUP KMITL building",
+    "Segment": "Building",
+    "Tons": 80,
+    "Year": 2024
+  },
+  {
+    "Project": "KamPeace Studio",
+    "Segment": "Building",
+    "Tons": 40,
+    "Year": 2024
+  },
+  {
+    "Project": "PENG SHEN TECHNOLOGY (แอเวอรี่ โฮลดิ้ง, สหพัฒน์)",
+    "Segment": "Factory",
+    "Tons": 350,
+    "Year": 2024
+  },
+  {
+    "Project": "Renovate Gymnasium Jira Nakorn",
+    "Segment": "Building",
+    "Tons": 120,
+    "Year": 2024
+  },
+  {
+    "Project": "PEA Concrete Factory",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": "CPN Evolution Data center",
+    "Segment": "Data center",
+    "Tons": 800,
+    "Year": 2024
+  },
+  {
+    "Project": "Debhakam Family Resident",
+    "Segment": "Building",
+    "Tons": 440,
+    "Year": 2024
+  },
+  {
+    "Project": "Inthanin Cafe @ Hadyai",
+    "Segment": "Building",
+    "Tons": 40,
+    "Year": 2024
+  },
+  {
+    "Project": "Buono Thailand",
+    "Segment": "Factory",
+    "Tons": 150,
+    "Year": 2024
+  },
+  {
+    "Project": "JK House",
+    "Segment": "Building",
+    "Tons": 30,
+    "Year": 2024
+  },
+  {
+    "Project": "Patong Go Mall",
+    "Segment": "Building",
+    "Tons": 60,
+    "Year": 2024
+  },
+  {
+    "Project": "NEXT 01",
+    "Segment": "Data center",
+    "Tons": 250,
+    "Year": 2024
+  },
+  {
+    "Project": "Iberry Central Kitchen",
+    "Segment": "Factory",
+    "Tons": 510,
+    "Year": 2024
+  },
+  {
+    "Project": "NEO factory ph.3",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2024
+  },
+  {
+    "Project": "Goodyear factory expansion",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": "New Narai Silom hotel",
+    "Segment": "Building",
+    "Tons": 550,
+    "Year": 2024
+  },
+  {
+    "Project": "CHMC Chemical plant",
+    "Segment": "Factory",
+    "Tons": 1000,
+    "Year": 2024
+  },
+  {
+    "Project": "BridgeStone NCR Extension",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": "F-Plus factory",
+    "Segment": "Factory",
+    "Tons": 250,
+    "Year": 2024
+  },
+  {
+    "Project": "BMW expansion HVB Gen.5",
+    "Segment": "Factory",
+    "Tons": 490,
+    "Year": 2024
+  },
+  {
+    "Project": "Central Khonkaen Campus",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": "Jurassic World @ Asiatique",
+    "Segment": "Building",
+    "Tons": 1000,
+    "Year": 2024
+  },
+  {
+    "Project": "PPE Group office ",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2024
+  },
+  {
+    "Project": "Satit Yala School",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2024
+  },
+  {
+    "Project": "Hangar Thai Airways @ Don Mueang",
+    "Segment": "Factory",
+    "Tons": 700,
+    "Year": 2024
+  },
+  {
+    "Project": "Kaiten House",
+    "Segment": "Others",
+    "Tons": 30,
+    "Year": 2024
+  },
+  {
+    "Project": "Porsche Design Tower Bangkok",
+    "Segment": "Building",
+    "Tons": 400,
+    "Year": 2024
+  },
+  {
+    "Project": "Religious Place Thaksin University",
+    "Segment": "Building",
+    "Tons": 80,
+    "Year": 2024
+  },
+  {
+    "Project": "New Mortar Plant Khaowong",
+    "Segment": "Factory",
+    "Tons": 2000,
+    "Year": 2024
+  },
+  {
+    "Project": "Warehouse Thaioil",
+    "Segment": "Factory",
+    "Tons": 375,
+    "Year": 2024
+  },
+  {
+    "Project": " Arunvit warehouse2",
+    "Segment": "Factory",
+    "Tons": 510,
+    "Year": 2024
+  },
+  {
+    "Project": " BWF Thailand",
+    "Segment": "Factory",
+    "Tons": 270,
+    "Year": 2024
+  },
+  {
+    "Project": " AWS Data center Ph.2",
+    "Segment": "Data center",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": " Sekisui S-Lec (Film)",
+    "Segment": "Factory",
+    "Tons": 550,
+    "Year": 2024
+  },
+  {
+    "Project": " MGC Electrotechno ",
+    "Segment": "Factory",
+    "Tons": 2000,
+    "Year": 2024
+  },
+  {
+    "Project": "Continental tyres 3rd Block",
+    "Segment": "Factory",
+    "Tons": 250,
+    "Year": 2024
+  },
+  {
+    "Project": " Nuclear Medicine SWU",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2024
+  },
+  {
+    "Project": " Chiangmai Airport Extension W3-W4",
+    "Segment": "Building",
+    "Tons": 250,
+    "Year": 2024
+  },
+  {
+    "Project": " Phanom Sarakham Intersection Tunnel_Sheet Pile IV",
+    "Segment": "Others",
+    "Tons": 490,
+    "Year": 2024
+  },
+  {
+    "Project": "Tyrolit factory",
+    "Segment": "Factory",
+    "Tons": 250,
+    "Year": 2024
+  },
+  {
+    "Project": "Leam Chabang Port",
+    "Segment": "Flood protection",
+    "Tons": 1099,
+    "Year": 2025
+  },
+  {
+    "Project": "เขื่อนป้องกันตลิ่งคลองเปรมประชากร",
+    "Segment": "Flood protection",
+    "Tons": 500,
+    "Year": 2025
+  },
+  {
+    "Project": "ปรับปรุงเขื่อนคลองบางนา",
+    "Segment": "Flood protection",
+    "Tons": 320,
+    "Year": 2025
+  },
+  {
+    "Project": "ป้องกันตลิ่งคูน้ำนายกิมสาย3  ดอนเมือง",
+    "Segment": "Flood protection",
+    "Tons": 191,
+    "Year": 2025
+  },
+  {
+    "Project": "ป้องกันน้ำท่วม คลองหลุมไผ่",
+    "Segment": "Flood protection",
+    "Tons": 95,
+    "Year": 2025
+  },
+  {
+    "Project": "ป้องกันน้ำท่วม ปากคลองสวนแดน",
+    "Segment": "Flood protection",
+    "Tons": 2250,
+    "Year": 2025
+  },
+  {
+    "Project": "ป้องกันน้ำท่วมสวนผัก คลองช่องหอม",
+    "Segment": "Flood protection",
+    "Tons": 318,
+    "Year": 2025
+  },
+  {
+    "Project": "ปรับปรุงเขื่อนคลองบางนา",
+    "Segment": "Flood protection",
+    "Tons": 400,
+    "Year": 2025
+  },
+  {
+    "Project": "ป้องกันตลิ่งคลองโสธรฉะเชิงเทรา",
+    "Segment": "Flood protection",
+    "Tons": 944,
+    "Year": 2025
+  },
+  {
+    "Project": "ป้องกันน้ำท่วมชัยนาท-อ่างทอง",
+    "Segment": "Flood protection",
+    "Tons": 305,
+    "Year": 2025
+  },
+  {
+    "Project": "ป้องกันน้ำท่วมสวนผัก คลองช่องหอม",
+    "Segment": "Flood protection",
+    "Tons": 215,
+    "Year": 2025
+  },
+  {
+    "Project": "Protection PTT Gas Pipeline",
+    "Segment": "Flood protection",
+    "Tons": 392,
+    "Year": 2025
+  },
+  {
+    "Project": " Birla Carbon",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": " Birla Carbon",
+    "Segment": "Factory",
+    "Tons": 1200,
+    "Year": 2025
+  },
+  {
+    "Project": " Faltec SRG Global",
+    "Segment": "Factory",
+    "Tons": 280,
+    "Year": 2025
+  },
+  {
+    "Project": "Le creuset kitchenware",
+    "Segment": "Factory",
+    "Tons": 600,
+    "Year": 2025
+  },
+  {
+    "Project": "Central Krabi",
+    "Segment": "Building",
+    "Tons": 220,
+    "Year": 2025
+  },
+  {
+    "Project": "Jin Sung Tractor Spare Parts Ph.3&4",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "BKF Office & warehose",
+    "Segment": "Building",
+    "Tons": 140,
+    "Year": 2025
+  },
+  {
+    "Project": "IMCT Isuzu Gateway",
+    "Segment": "Factory",
+    "Tons": 2000,
+    "Year": 2025
+  },
+  {
+    "Project": "PCG Pet food_Bang Bo",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": "Petchaburi Kasetphan Distribution center",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "Preserved food specialty factory",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2025
+  },
+  {
+    "Project": "Carabao Group Headquarter",
+    "Segment": "Building",
+    "Tons": 400,
+    "Year": 2025
+  },
+  {
+    "Project": "Thai synchrotron national lab",
+    "Segment": "Building",
+    "Tons": 1000,
+    "Year": 2025
+  },
+  {
+    "Project": "Rest Area Motorway Srirahca",
+    "Segment": "Building",
+    "Tons": 500,
+    "Year": 2025
+  },
+  {
+    "Project": "Musashi battery",
+    "Segment": "Factory",
+    "Tons": 800,
+    "Year": 2025
+  },
+  {
+    "Project": "Thai Elephant Conservation Center",
+    "Segment": "Building",
+    "Tons": 400,
+    "Year": 2025
+  },
+  {
+    "Project": "Majestic Food factory",
+    "Segment": "Factory",
+    "Tons": 350,
+    "Year": 2025
+  },
+  {
+    "Project": "Bluechips Microhouse",
+    "Segment": "Factory",
+    "Tons": 160,
+    "Year": 2025
+  },
+  {
+    "Project": "Thai Vegetable Oil factory",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2025
+  },
+  {
+    "Project": "Expansion TID factory",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2025
+  },
+  {
+    "Project": "Refined oil Cook brand",
+    "Segment": "Factory",
+    "Tons": 600,
+    "Year": 2025
+  },
+  {
+    "Project": "One Asia Data center",
+    "Segment": "Data center",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "Roof structure Central Rattanathibet",
+    "Segment": "Building",
+    "Tons": 600,
+    "Year": 2025
+  },
+  {
+    "Project": "Renovate The East Asiatic building",
+    "Segment": "Building",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "Yaokun Machinery",
+    "Segment": "Factory",
+    "Tons": 250,
+    "Year": 2025
+  },
+  {
+    "Project": "Ladsawai Municipality building",
+    "Segment": "Building",
+    "Tons": 170,
+    "Year": 2025
+  },
+  {
+    "Project": "Celestica Ph.2",
+    "Segment": "Factory",
+    "Tons": 8000,
+    "Year": 2025
+  },
+  {
+    "Project": "Centrino Avenue",
+    "Segment": "Building",
+    "Tons": 50,
+    "Year": 2025
+  },
+  {
+    "Project": "MRO U-Tpao",
+    "Segment": "Factory",
+    "Tons": 9000,
+    "Year": 2025
+  },
+  {
+    "Project": "St. Isidore's Church",
+    "Segment": "Building",
+    "Tons": 50,
+    "Year": 2025
+  },
+  {
+    "Project": "COSMAX Thailand",
+    "Segment": "Factory",
+    "Tons": 2000,
+    "Year": 2025
+  },
+  {
+    "Project": "Feedmill Kasetpanit",
+    "Segment": "Factory",
+    "Tons": 500,
+    "Year": 2025
+  },
+  {
+    "Project": "Thai Murata ph.2",
+    "Segment": "Factory",
+    "Tons": 1000,
+    "Year": 2025
+  },
+  {
+    "Project": "Equinix Data center",
+    "Segment": "Data center",
+    "Tons": 700,
+    "Year": 2025
+  },
+  {
+    "Project": "Don Muang T3 (New International terminal)",
+    "Segment": "Building",
+    "Tons": 2000,
+    "Year": 2025
+  },
+  {
+    "Project": "Central cold storage",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": "Defence Phamaceutical Factory (โรงงานเภสัชกรรมทหาร)",
+    "Segment": "Factory",
+    "Tons": 240,
+    "Year": 2025
+  },
+  {
+    "Project": "Universal Polybag factory",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2025
+  },
+  {
+    "Project": "Tomorrowland Pattaya (Rugby field)",
+    "Segment": "Building",
+    "Tons": 400,
+    "Year": 2025
+  },
+  {
+    "Project": "Damac 4 (EDGNEX)",
+    "Segment": "Data center",
+    "Tons": 1500,
+    "Year": 2025
+  },
+  {
+    "Project": "Damac 5 (EDGNEX)",
+    "Segment": "Data center",
+    "Tons": 1500,
+    "Year": 2025
+  },
+  {
+    "Project": "Renovate Central Rama9",
+    "Segment": "Building",
+    "Tons": 250,
+    "Year": 2025
+  },
+  {
+    "Project": "TKS ASRS warehouse",
+    "Segment": "Factory",
+    "Tons": 250,
+    "Year": 2025
+  },
+  {
+    "Project": "Car Serv @ Ladprao",
+    "Segment": "Building",
+    "Tons": 50,
+    "Year": 2025
+  },
+  {
+    "Project": "STT GDC- Data center BKK 2",
+    "Segment": "Data center",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": "Refuse Derived Fuel : RDF factory",
+    "Segment": "Factory",
+    "Tons": 600,
+    "Year": 2025
+  },
+  {
+    "Project": "Google Data center ph.4-6",
+    "Segment": "Data center",
+    "Tons": 10200,
+    "Year": 2025
+  },
+  {
+    "Project": "National starch",
+    "Segment": "Factory",
+    "Tons": 500,
+    "Year": 2025
+  },
+  {
+    "Project": "ARC Food Technologies",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "KAGAWA ",
+    "Segment": "Factory",
+    "Tons": 120,
+    "Year": 2025
+  },
+  {
+    "Project": "SAN-EN factory",
+    "Segment": "Factory",
+    "Tons": 100,
+    "Year": 2025
+  },
+  {
+    "Project": "Khun Tawee House",
+    "Segment": "Others",
+    "Tons": 30,
+    "Year": 2025
+  },
+  {
+    "Project": "Shunho Optics",
+    "Segment": "Factory",
+    "Tons": 1700,
+    "Year": 2025
+  },
+  {
+    "Project": "Kawasaki_Motorcycle testing center",
+    "Segment": "Factory",
+    "Tons": 350,
+    "Year": 2025
+  },
+  {
+    "Project": "Quasar Medical (Thailand)",
+    "Segment": "Factory",
+    "Tons": 900,
+    "Year": 2025
+  },
+  {
+    "Project": "Expansion Siam Michelin Nong kae",
+    "Segment": "Factory",
+    "Tons": 500,
+    "Year": 2025
+  },
+  {
+    "Project": "Dulwich College Bang Na",
+    "Segment": "Building",
+    "Tons": 1000,
+    "Year": 2025
+  },
+  {
+    "Project": "The Aramis Sukhumvit 24",
+    "Segment": "Building",
+    "Tons": 180,
+    "Year": 2025
+  },
+  {
+    "Project": "K2 Data Center @WHA",
+    "Segment": "Data center",
+    "Tons": 2500,
+    "Year": 2025
+  },
+  {
+    "Project": "Siam Premium Outlet Phuket",
+    "Segment": "Building",
+    "Tons": 450,
+    "Year": 2025
+  },
+  {
+    "Project": "Spring Kitchen",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": "ตึกฟื้นฟูสมรรถภาพ",
+    "Segment": "Building",
+    "Tons": 120,
+    "Year": 2025
+  },
+  {
+    "Project": "Thai Royal Frozen",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": "Siam Discovery & Siam Center Renovation",
+    "Segment": "Building",
+    "Tons": 500,
+    "Year": 2025
+  },
+  {
+    "Project": "Phrae Christian Hospital",
+    "Segment": "Building",
+    "Tons": 250,
+    "Year": 2025
+  },
+  {
+    "Project": "Multi Propose Building",
+    "Segment": "Building",
+    "Tons": 180,
+    "Year": 2025
+  },
+  {
+    "Project": "BFS New Cargo Warehouse",
+    "Segment": "Factory",
+    "Tons": 600,
+    "Year": 2025
+  },
+  {
+    "Project": "Yotse Boutique Hotel",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2025
+  },
+  {
+    "Project": "Isuzu Painting Factory",
+    "Segment": "Factory",
+    "Tons": 350,
+    "Year": 2025
+  },
+  {
+    "Project": "New Terminal Surattani Airport",
+    "Segment": "Building",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "Hastin International School ",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": "Dayone Data center",
+    "Segment": "Data center",
+    "Tons": 1000,
+    "Year": 2025
+  },
+  {
+    "Project": "Thai Hachiban Factory",
+    "Segment": "Factory",
+    "Tons": 150,
+    "Year": 2025
+  },
+  {
+    "Project": "Qualitech Office & Warehouse",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": "Michelin ASRS Warehouse",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2025
+  },
+  {
+    "Project": "Aero Engineering Workshop @ KMITL",
+    "Segment": "Building",
+    "Tons": 71,
+    "Year": 2025
+  },
+  {
+    "Project": "National Cancer Institute",
+    "Segment": "Building",
+    "Tons": 150,
+    "Year": 2025
+  },
+  {
+    "Project": "Lays factory",
+    "Segment": "Factory",
+    "Tons": 120,
+    "Year": 2025
+  },
+  {
+    "Project": "Siam Michelin New factory",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "Canal bridge Muak Lek",
+    "Segment": "Others",
+    "Tons": 50,
+    "Year": 2025
+  },
+  {
+    "Project": "Thai Beverage Can",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "Honglin Electric Technology(Thailand)",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "Ivory Electronics",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "Suntory PEPSICO ASRS warehouse",
+    "Segment": "Factory",
+    "Tons": 250,
+    "Year": 2025
+  },
+  {
+    "Project": "Kaeng Khoi house",
+    "Segment": "Others",
+    "Tons": 30,
+    "Year": 2025
+  },
+  {
+    "Project": "CloudHQ Data center",
+    "Segment": "Data center",
+    "Tons": 1200,
+    "Year": 2025
+  },
+  {
+    "Project": "New Terminal Chiang rai airport",
+    "Segment": "Building",
+    "Tons": 500,
+    "Year": 2025
+  },
+  {
+    "Project": "KMUTNB Techno Park",
+    "Segment": "Building",
+    "Tons": 120,
+    "Year": 2025
+  },
+  {
+    "Project": "MWIT Dormitory",
+    "Segment": "Building",
+    "Tons": 80,
+    "Year": 2025
+  },
+  {
+    "Project": "TE Connectivity factory",
+    "Segment": "Factory",
+    "Tons": 820,
+    "Year": 2025
+  },
+  {
+    "Project": "Tomorrowland Pattaya (Main stage)",
+    "Segment": "Others",
+    "Tons": 500,
+    "Year": 2025
+  },
+  {
+    "Project": "Narathiwat ​​observation tower",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2025
+  },
+  {
+    "Project": "Multipropose Thaksin University",
+    "Segment": "Building",
+    "Tons": 80,
+    "Year": 2025
+  },
+  {
+    "Project": "Cargill Feed mill Korat",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2025
+  },
+  {
+    "Project": "Multi Propose Suranaree University",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2025
+  },
+  {
+    "Project": "Syncmold Enterprises ",
+    "Segment": "Factory",
+    "Tons": 450,
+    "Year": 2025
+  },
+  {
+    "Project": "Thaveevong Industry food",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "TWD Logistics",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2025
+  },
+  {
+    "Project": "Panasonic Circuit board materials",
+    "Segment": "Factory",
+    "Tons": 500,
+    "Year": 2025
+  },
+  {
+    "Project": "Topaz B-Grim",
+    "Segment": "Data center",
+    "Tons": 1700,
+    "Year": 2025
+  },
+  {
+    "Project": "MICHELIN (Nong Khae)",
+    "Segment": "Factory",
+    "Tons": 500,
+    "Year": 2025
+  },
+  {
+    "Project": "Makro Distribution center",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": "Tennis court Cellular Beam",
+    "Segment": "Building",
+    "Tons": 60,
+    "Year": 2025
+  },
+  {
+    "Project": "Quaker Industrial fluids factory",
+    "Segment": "Factory",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "Tennis court @ Phutthabucha ",
+    "Segment": "Building",
+    "Tons": 50,
+    "Year": 2025
+  },
+  {
+    "Project": "BMA Steel Bridge @ Sukhapiban 2",
+    "Segment": "Others",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": "F-Plus expansion",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": "GSA Data Center 02",
+    "Segment": "Data center",
+    "Tons": 1000,
+    "Year": 2025
+  },
+  {
+    "Project": "Farmhouse Whole Wheat flour",
+    "Segment": "Factory",
+    "Tons": 250,
+    "Year": 2025
+  },
+  {
+    "Project": "Damax Data center 3",
+    "Segment": "Data center",
+    "Tons": 1500,
+    "Year": 2025
+  },
+  {
+    "Project": "True ICT ",
+    "Segment": "Data center",
+    "Tons": 500,
+    "Year": 2025
+  },
+  {
+    "Project": "Syrup factory Ubon ethanol",
+    "Segment": "Factory",
+    "Tons": 600,
+    "Year": 2025
+  },
+  {
+    "Project": "Car park Kanlapaphruek market ",
+    "Segment": "Building",
+    "Tons": 300,
+    "Year": 2025
+  },
+  {
+    "Project": "พระมหาเจดีย์พุทธฉัพพรรณรังสี (หลวงปู่ศิลา)",
+    "Segment": "Others",
+    "Tons": 100,
+    "Year": 2025
+  },
+  {
+    "Project": "Pornpiwat Yanyon Head office",
+    "Segment": "Building",
+    "Tons": 70,
+    "Year": 2025
+  },
+  {
+    "Project": "ASRS Sika warehouse",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": "ก.เจริญคอนกรีต กาฬสินธุ์",
+    "Segment": "Building",
+    "Tons": 80,
+    "Year": 2025
+  },
+  {
+    "Project": "Expansion Samui airport",
+    "Segment": "Building",
+    "Tons": 350,
+    "Year": 2025
+  },
+  {
+    "Project": "Lotus Oasis Pattanakarn",
+    "Segment": "Building",
+    "Tons": 200,
+    "Year": 2025
+  },
+  {
+    "Project": "เขื่อนป้องกันตลิ่งริมแม่น้ำมูล",
+    "Segment": "Flood protection",
+    "Tons": 300,
+    "Year": 2026
+  },
+  {
+    "Project": "เขื่อนป้องกันตลิ่งริมคลองบางพระครู",
+    "Segment": "Flood protection",
+    "Tons": 0,
+    "Year": 2026
+  },
+  {
+    "Project": "เขื่อนป้องกันตลิ่งริมแม่น้ำเจ้าพระยา ชัยนาท",
+    "Segment": "Flood protection",
+    "Tons": 0,
+    "Year": 2026
+  },
+  {
+    "Project": "เขื่อนป้องกันตลิ่งริมแม่น้ำท่าจีน",
+    "Segment": "Flood protection",
+    "Tons": 300,
+    "Year": 2026
+  },
+  {
+    "Project": "เขื่อนป้องกันตลิ่งริมแม่น้ำน้อย อ่างทอง",
+    "Segment": "Flood protection",
+    "Tons": 300,
+    "Year": 2026
+  },
+  {
+    "Project": "Depot High Speed Train Ph.2",
+    "Segment": "Factory",
+    "Tons": 1500,
+    "Year": 2026
+  },
+  {
+    "Project": "Isuzu Unibody frame factory",
+    "Segment": "Factory",
+    "Tons": 500,
+    "Year": 2026
+  },
+  {
+    "Project": "Fast Fac rental warehouse",
+    "Segment": "Factory",
+    "Tons": 180,
+    "Year": 2026
+  },
+  {
+    "Project": "Khao Hin Lek Fai Observation & Skywalk",
+    "Segment": "Others",
+    "Tons": 150,
+    "Year": 2026
+  },
+  {
+    "Project": "Nescafe coffee factory",
+    "Segment": "Factory",
+    "Tons": 1200,
+    "Year": 2026
+  },
+  {
+    "Project": "Healthy Max warehouse",
+    "Segment": "Factory",
+    "Tons": 100,
+    "Year": 2026
+  },
+  {
+    "Project": "Celestica Ph.3 ",
+    "Segment": "Factory",
+    "Tons": 12000,
+    "Year": 2026
+  },
+  {
+    "Project": "EDEN Sport complex",
+    "Segment": "Building",
+    "Tons": 600,
+    "Year": 2026
+  },
+  {
+    "Project": "BDMS WELLNESS LANGSUAN ",
+    "Segment": "Building",
+    "Tons": 500,
+    "Year": 2026
+  },
+  {
+    "Project": "CP ALL office & Warehouse @ Korat",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2026
+  },
+  {
+    "Project": "Nescafe ASRS warehouse",
+    "Segment": "Factory",
+    "Tons": 1100,
+    "Year": 2026
+  },
+  {
+    "Project": "Khun Ananda house @ Khaoyai",
+    "Segment": "Others",
+    "Tons": 110,
+    "Year": 2026
+  },
+  {
+    "Project": "Marketland village Ladkrabang Ph.2",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2026
+  },
+  {
+    "Project": "Lucky union foods",
+    "Segment": "Factory",
+    "Tons": 200,
+    "Year": 2026
+  },
+  {
+    "Project": "Futran Gear factory",
+    "Segment": "Factory",
+    "Tons": 400,
+    "Year": 2026
+  },
+  {
+    "Project": "Chulachomklao Royal Military building",
+    "Segment": "Building",
+    "Tons": 100,
+    "Year": 2026
+  },
+  {
+    "Project": "Furukawa FITEL",
+    "Segment": "Factory",
+    "Tons": 3000,
+    "Year": 2026
+  },
+  {
+    "Project": "Chongdee Headquarter Office",
+    "Segment": "Factory",
+    "Tons": 50,
+    "Year": 2026
+  },
+  {
+    "Project": "World-Class Attractions Central Phuket 3",
+    "Segment": "Building",
+    "Tons": 600,
+    "Year": 2026
+  },
+  {
+    "Project": "Nexus project (Synthetic ph.1)",
+    "Segment": "Building",
+    "Tons": 400,
+    "Year": 2026
+  },
+  {
+    "Project": "ก่อสร้างสายส่ง 500 กิโลโวลต์ (500 kV) ชายแดนไทย/สปป.ลาว - น่าน",
+    "Segment": "Transmission line",
+    "Tons": 9700,
+    "Year": 2026
+  },
+  {
+    "Project": "ก่อสร้างสายส่ง 500 กิโลโวลต์ (500 kV) น่าน - เด่นชัย 1",
+    "Segment": "Transmission line",
+    "Tons": 5800,
+    "Year": 2026
+  },
+  {
+    "Project": "ก่อสร้างสายส่ง 500 กิโลโวลต์ (500 kV) น่าน - เด่นชัย 2",
+    "Segment": "Transmission line",
+    "Tons": 7100,
+    "Year": 2026
+  },
+  {
+    "Project": "โครงการปรับปรุงแนวป้องกันน้ำท่วมริมแม่น้ำเจ้าพระยา ช่วงถนนท่าดินแดงถึงคลองวัดทองธรรมชาติ เขตคลองสาน กทม.",
+    "Segment": "Flood protection",
+    "Tons": 900,
+    "Year": 2026
+  },
+  {
+    "Project": "งานก่อสร้างและปรับปรุงแนวป้องกันน้ำท่วมริมแม่น้ำเจ้าพระยา บริเวณคลอง\nมอญถึงคลองเตาอิฐ",
+    "Segment": "Flood protection",
+    "Tons": 400,
+    "Year": 2026
+  },
+  {
+    "Project": "งานปรับปรุงแนวป้องกันน้ำท่วมริมแม่น้ำเจ้าพระยาบริเวณวัดอนัมนิกายาราม จากสถานีสูบน้ำคลองบางซ่อนถึงประตูระบายน้ำบางโพขวาง",
+    "Segment": "Flood protection",
+    "Tons": 450,
+    "Year": 2026
+  },
+  {
+    "Project": "รพ. บางนา สังกัด กรุงเทพมหานคร",
+    "Segment": "Building",
+    "Tons": 1000,
+    "Year": null
+  },
+  {
+    "Project": "ก่อสร้างโครงการก่อสร้างช่องประตูเรือสัญจรพร้อมปรับปรุงสถานีสูบน้ำคลองบางกอกใหญ่",
+    "Segment": "Flood protection",
+    "Tons": 980,
+    "Year": null
+  }
+]
